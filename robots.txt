@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eureka1220.github.io/MyPortfolio/sitemap.xml
+Sitemap: https://ivanmalong.netlify.app/sitemap.xml
